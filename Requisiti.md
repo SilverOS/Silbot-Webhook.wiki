@@ -8,7 +8,7 @@ Ecco come ottenerlo:
 Su un VPS potete ottenere il certificato SSL in due modi:
 1. Con [Let's Encrypt](https://letsencrypt.org/)
 2. Con [CloudFlare](https://www.cloudflare.com)
-Con cloudflare avrete bisogno di un dominio, vi consiglio di ottenerne uno gratis da [Freenom](http://freenom.com). 
+Con entrambi i metodi avrete bisogno di un dominio, vi consiglio di ottenerne uno gratis da [Freenom](http://freenom.com). 
 Una volta ottenuto il dominio dovrete [impostare i nameserver](https://support.cloudflare.com/hc/en-us/articles/205195708-Step-3-Change-your-domain-name-servers-to-Cloudflare) nel pannello di freenom a quelli di CloudFlare. A questo punto vi pasterà aspettare il trasferimento (Massimo 48 ore) e poi puntare un record A sull'ip del vostro VPS.
 
 ## Altervista
