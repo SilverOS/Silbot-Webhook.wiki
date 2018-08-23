@@ -7,4 +7,5 @@ Il database é composto da un array composto da array aventi come index i chat_i
 * username: l'username dell'utente
 * page: note aggiuntive, ban se un utente é bannato, group se é stato visto dal bot in un gruppo.
 
-La base dispone delle funzioni id(); username(); e jsonsave();, da mettere sempre prima di un exit; o il file non verrà salvato.
+La base dispone delle funzioni id(); username(); e jsonsave();
+**NOTA** jsonsave sempre prima di un exit; o il file non verrà salvato.
