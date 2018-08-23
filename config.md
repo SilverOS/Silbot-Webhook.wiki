@@ -14,3 +14,6 @@ Dal config potete configurare a vostro piacimento la base, lo potete trovare in 
 *tastiera: Scegli il tipo di tastiera preferito. (reply o inline)
 *funziona_modificati: scegli se far funzionare i messaggi modificati (true o false)
 *funziona_inoltrati: scegli se far funzionare i messaggi inoltrati (true o false)
+# Admin
+Per aggiungere degli utenti alla lista degli admin basterà inserirli nell'array $admin in index.php. 
+Inoltre é disponibile la variabile $isadmin che controlla se un utente é admin.
