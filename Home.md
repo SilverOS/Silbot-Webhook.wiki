@@ -1,4 +1,7 @@
 # Silbot 
+
+DOCUMENTAZIONE ANCORA NON COMPLETA
+
 Silbot è una base per bot telegram in PHP creata per essere semplice,sicura e veloce ma anche completa e duttile. 
 Ne esistono due versioni:
 1. [Webhook](https://github.com/SilverOS/Silbot-Webhook)
