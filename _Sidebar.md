@@ -7,3 +7,4 @@
   * [File](https://github.com/SilverOS/Silbot-Webhook/wiki/File)
   * Database
      * [Mysql](https://github.com/SilverOS/Silbot-Webhook/wiki/Mysql)
+     * [Json](https://github.com/SilverOS/Silbot-Webhook/wiki/Json)
