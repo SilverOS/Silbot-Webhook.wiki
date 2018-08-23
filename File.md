@@ -11,3 +11,6 @@ Contiene le variabili degli update di Telegram
 - - -
 ## database.php
 Contiene la connessione al database ,la sua gestione e la sua installazione.
+- - -
+## comandi.php
+Questo é il file che modificherete maggiormente, lí inserirete i comandi principali.
