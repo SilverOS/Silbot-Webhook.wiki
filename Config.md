@@ -1,5 +1,3 @@
-# Config
-
 In the <code>config.php</code> file you will find an array, $config, where you can set pre-defined values for some botapi variables if not included in the function, such as <code>disable_notification</code>. You can also set if you want a MySQL database.
 Important values:
 
