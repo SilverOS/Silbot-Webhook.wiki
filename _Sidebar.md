@@ -7,7 +7,7 @@
   * [MySQL](https://github.com/SilverOS/Silbot-Webhook/wiki/MySQL)
   * <details><summary>Objects</summary>
     <ul> 
-    <li>[update](https://github.com/SilverOS/Silbot-Webhook/wiki/update)</li>
-    <li>[botApi](https://github.com/SilverOS/Silbot-Webhook/wiki/botApi)</li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/update">update</a></li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/botApi">botApi</a></li>
     </ul>
     </details>
