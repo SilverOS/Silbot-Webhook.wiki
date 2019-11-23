@@ -5,7 +5,9 @@
   * [Configuration](https://github.com/SilverOS/Silbot-Webhook/wiki/config)
   * [Files](https://github.com/SilverOS/Silbot-Webhook/wiki/File)
   * MySQL setup
-  * <details open>
-<summary>Functions</summary>
-    * sendMessage
-</details>
+  * <details><summary>Objects</summary>
+    <ul> 
+    <li>message</li>
+    <li>Ciao</li>
+    </ul>
+    </details>
