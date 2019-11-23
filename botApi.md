@@ -1,3 +1,3 @@
 The botApi class can be found in functions/botapi.php and it's automatically imported when config.php is imported.
-This function has the task to send requests to Telegram severs. It's initialized using the bot API token (in format "botTOKEN") and the config variable.
+This function has the task to send requests to Telegram severs. It's initialized using the bot API token (in format "botTOKEN") and the <a href="https://github.com/SilverOS/Silbot-Webhook/wiki/Config">config</a> variable.
 The methods in this class are mostly the [Telegram methods](https://core.telegram.org/bots/api#available-methods) excluding `sendRequest`, that is the main method used by other methods to send requests.
