@@ -1,0 +1,3 @@
+You an find this class in `functions/update.php`. 
+This class manages the update arrived from Telegram, creating variables and saving the users in the database.
+To be use it you need to import it (It's not automatically imported in config.php) and you can initialize this class giving the encoded JSON of the update, the token of the bot (in format "botTOKEN") and the config variable. It's automatically called in [index.php](https://github.com/SilverOS/Silbot-Webhook/blob/master/index.php#L6). With the dafault variables this function should look like `$update = new update(file_get_contents('php://input'), $token, $config);`
