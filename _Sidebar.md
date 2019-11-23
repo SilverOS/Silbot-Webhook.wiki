@@ -2,8 +2,8 @@
   * Installation
     * [Requirements](https://github.com/SilverOS/Silbot-Webhook/wiki/Requirements)
     * [Webhook](https://github.com/SilverOS/Silbot-Webhook/wiki/Webhook)
-  * [Configuration](https://github.com/SilverOS/Silbot-Webhook/wiki/config)
-  * [Files](https://github.com/SilverOS/Silbot-Webhook/wiki/File)
+  * [Configuration](https://github.com/SilverOS/Silbot-Webhook/wiki/Config)
+  * [Files](https://github.com/SilverOS/Silbot-Webhook/wiki/Files)
   * MySQL setup
   * <details><summary>Objects</summary>
     <ul> 
