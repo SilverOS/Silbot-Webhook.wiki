@@ -6,7 +6,7 @@ Then, there is the file <code>functions/update.php</code> whose purpose is to se
 
 In conclusion, index.php make same important variables easier tu write and execute commands.php, where the bot's code should be written.
 
-<b>You can include config.php in an external file to use the framework's functions and objects without elaborating an update</b>
+<b>You can include <a href="https://github.com/SilverOS/Silbot-Webhook/wiki/Config">config.php</a> in an external file to use the framework's functions and objects without elaborating an update</b>
 - - -
 # Plugins
 
