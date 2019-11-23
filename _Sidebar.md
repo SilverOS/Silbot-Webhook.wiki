@@ -9,6 +9,8 @@
     <ul> 
     <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/update">update</a></li>
     <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/botApi">botApi</a></li>
+    <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/message">message</a></summary>
+    <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/forward">forward()</a></li></ul></details>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/user">user</a></summary>
     <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/db_save">db_save()</a></li>
     <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/db_save">db</a></li></ul></li>
