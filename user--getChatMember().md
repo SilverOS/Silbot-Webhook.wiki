@@ -1,4 +1,4 @@
-<a href="https://github.com/SilverOS/Silbot-Webhook/blob/6da5e49d896c202ae43cd1702ad99c08e3b23b84/functions/objects.php#L46">message->getChatMember()</a> get user information using [getChatMember](https://core.telegram.org/bots/api#getchatmember).
+<a href="https://github.com/SilverOS/Silbot-Webhook/blob/6da5e49d896c202ae43cd1702ad99c08e3b23b84/functions/objects.php#L46">user->getChatMember()</a> get user information using [getChatMember](https://core.telegram.org/bots/api#getchatmember).
 
 ```php
 function getChatMember($chat_id,$botObject = false)
