@@ -24,8 +24,7 @@
     <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/chat--getChatMember()">getChatMember()</a></li>
     <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/chat--getChat()">getChat()</a></li>
     <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/chat--getChatAdministrators()">getChatAdministrators()</a></li>
-    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/chat--getChatInviteLink()">getChatInviteLink()</a></li></ul>
-</li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/chat--getChatInviteLink()">getChatInviteLink()</a></li>
     
     </ul>
     </details>
