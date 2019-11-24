@@ -1,0 +1,1 @@
+`$this->db` variable is assigned in `user` and `chat` objects and creates a new DBUser object.
