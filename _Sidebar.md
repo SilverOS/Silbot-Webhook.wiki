@@ -14,7 +14,11 @@
     <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/message--deleteMessage">deleteMessage()</a></li></ul></details>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/user">user</a></summary>
     <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/db_save()">db_save()</a></li>
-    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/db">db</a></li></ul></li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/db">db</a></li>
+<li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/user--getChatMember()">getChatMember</a></li>
+<li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/user--isAdmin()">isAdmin()</a></li>
+<li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/user--isMember()">isMember()</a></li>
+</ul></li>
     
     </ul>
     </details>
