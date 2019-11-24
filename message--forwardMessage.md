@@ -3,5 +3,5 @@
 ```php
 function forwardMessage ($chat_id,$botObject = false)
 ```
-* `$chat_id` **REUQIRED**: is the ID of the chat to forward the message
+* `$chat_id` **REQUIRED**: is the ID of the chat to forward the message
 * `$botObject` **OPTIONAL**: is a <a href="https://github.com/SilverOS/Silbot-Webhook/wiki/botApi">botApi</a> object, if not defined uses a global variable `$bot`
