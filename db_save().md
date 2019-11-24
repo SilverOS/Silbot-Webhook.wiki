@@ -1,1 +1,1 @@
-`db_save()` method saves a user in the bot's table and creates the variable `$this->db` with a DBUser object. This function will save users that are only in groups and haven't started the bot yet with state 'group'. 
+`db_save()` method works only with [MySQL](https://github.com/SilverOS/Silbot-Webhook/wiki/MySQL) saves a user in the bot's table and creates the variable `$this->db` with a DBUser object. This function will save users that are only in groups and haven't started the bot yet with state 'group'. 
