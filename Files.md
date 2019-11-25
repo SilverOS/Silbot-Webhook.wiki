@@ -1,8 +1,8 @@
 # How it works
 
-In the file <code>functions/botapi.php</code> there is the botApi class, where there are the functions to make requests to the botapi. In index.php is defined in <code>$bot</code>, so to send a message you can use <code>$bot->sendMessage('Chat_ID','Text');</code>.
+In the file <code>functions/botapi.php</code> there is the [botApi](https://github.com/SilverOS/Silbot-Webhook/wiki/botApi) class, where there are the functions to make requests to the botapi. In index.php is defined in <code>$bot</code>, so to send a message you can use <code>$bot->sendMessage('Chat_ID','Text');</code>.
 
-Then, there is the file <code>functions/update.php</code> whose purpose is to set variables, sort the update and, if set, save users in the database. The variables are set dinamically, the objects which do this are in <code>functions/objects.php</code>.
+Then, there is the file <code>functions/update.php</code> containing the [update](https://github.com/SilverOS/Silbot-Webhook/wiki/update) class whose purpose is to set variables, sort the update and, if set, save users in the database. The variables are set dinamically, the objects which do this are in <code>functions/objects.php</code>.
 
 In conclusion, index.php make same important variables easier tu write and execute commands.php, where the bot's code should be written.
 
