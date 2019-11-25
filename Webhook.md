@@ -1,4 +1,3 @@
-# Webhook
 
 To set the bot's webhook you have to do a setWebhook request to the botAPI using this format:
 <code>https://api.telegram.org/botTOKEN/setWebhook?url=https://your.server.com/path/index.php?token=TOKEN</code>
