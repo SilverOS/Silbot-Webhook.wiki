@@ -8,7 +8,8 @@
   * <details><summary>Objects</summary>
     <ul> 
     <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/update">update</a></li>
-    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/botApi">botApi</a></li>
+    <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/botApi">botApi</a></summary>
+    <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/botApi--sendRequest()">sendRequest()</a></li></ul></details></li>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/message">message</a></summary>
     <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/message--forwardMessage">forwardMessage()</a></li>
     <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/message--deleteMessage">deleteMessage()</a></li></ul></details>
