@@ -37,6 +37,6 @@
     <li><details><summary>Media</summary>
     <ul>
 <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/photo">photo</a></summary><ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li></ul></details></li>
-<li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/file">file</a></summary><ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/file_download()">download()</a></li></ul></details></li>
+<li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/file">file</a></summary><ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/file_download()">download()</a></li></li>
 </ul></details></li>
 </ul>
