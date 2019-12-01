@@ -1,4 +1,4 @@
-<a href="https://github.com/SilverOS/Silbot-Webhook/blob/8116be9457338e430aa7ed502f4f64d7d5d41c70/functions/objects.php#L308">callback_query->answe()</a> send a [answerCallbackQuery](https://core.telegram.org/bots/api#answercallbackquery) request using the id of the current callback query.
+<a href="https://github.com/SilverOS/Silbot-Webhook/blob/8116be9457338e430aa7ed502f4f64d7d5d41c70/functions/objects.php#L308">callback_query->answer()</a> send a [answerCallbackQuery](https://core.telegram.org/bots/api#answercallbackquery) request using the id of the current callback query.
 
 ```php
 function answer ($text=false,$show_alert = false,$url = false,$cache_time = false,$botObject=false)
