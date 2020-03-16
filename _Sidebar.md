@@ -35,11 +35,15 @@
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/DBUser">DBUser</a></summary>
     <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/setColumn()">setColumn()</a></li></ul>
     </details>
-    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/TGDBUser">TGDBUser</a></li>
+    <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/TGDBUser">TGDBUser</a></summary>
+    <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/htmlmention">htmlmention</a></li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/setColumn()">setColumn()</a></li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/markdownmention">markdownmention</a></li></ul></details>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/callback_query">callback_query</a></summary>
     <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/answer()">answer()</a></li></ul>    </details>
     <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/inline_query">inline_query</a></li>
-    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/response">response</a></li>
+    <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/response">response</a></summary>
+    <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/raw">raw</a></li></ul></details>
     <li><details><summary>Media</summary>
 
     <ul>
