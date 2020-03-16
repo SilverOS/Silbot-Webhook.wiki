@@ -42,6 +42,8 @@
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/callback_query">callback_query</a></summary>
     <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/answer()">answer()</a></li></ul>    </details>
     <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/inline_query">inline_query</a></li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/entityParser">entityParser</a></li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/generic_json">generic_json</a></li>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/response">response</a></summary>
     <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/raw">raw</a></li></ul></details>
     <li><details><summary>Media</summary>
