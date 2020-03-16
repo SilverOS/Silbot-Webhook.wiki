@@ -1,0 +1,1 @@
+Variable of [response](https://github.com/SilverOS/Silbot-Webhook/wiki/response) object, it contains json encoded response.
