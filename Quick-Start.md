@@ -1,5 +1,10 @@
 Silbot is made to make everything faster and easier:
 
+### Sending a Message
+```php
+$bot->sendMessage($chat,'Hello!'); //first way
+$bot->sendMessage($chat->id,'Hello!'); //second way
+```
 ### Answering a callback query
 ```php
 $callback->answer();
@@ -17,6 +22,7 @@ $message->deleteMessage();
 ### Checking if a user is in a chat
 ```php
 $user->isMember($chat->id);
+$user->isMember($chat);
 ```
 
 
