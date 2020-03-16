@@ -1,4 +1,4 @@
-The [setColumn()](https://github.com/SilverOS/Silbot-Webhook/blob/6da5e49d896c202ae43cd1702ad99c08e3b23b84/functions/objects.php#L109) method is made to easly change a value of a column for a user without repeating the query for a [DBUser](https://github.com/SilverOS/Silbot-Webhook/wiki/DBUser) object.
+The [setColumn()](https://github.com/SilverOS/Silbot-Webhook/blob/6da5e49d896c202ae43cd1702ad99c08e3b23b84/functions/objects.php#L109) method is made to easly change a value of a column for a user without repeating the query for a [DBUser](https://github.com/SilverOS/Silbot-Webhook/wiki/DBUser) or [TGDBUser](https://github.com/SilverOS/Silbot-Webhook/wiki/TGDBUser) object.
 ```php
 function setColoumn ($column,$value)
 ```
