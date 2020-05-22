@@ -2,6 +2,7 @@
   * [Quick Start](https://github.com/SilverOS/Silbot-Webhook/wiki/Quick-Start)
   * Installation
     * [Requirements](https://github.com/SilverOS/Silbot-Webhook/wiki/Requirements)
+    * [Installer](https://github.com/SilverOS/Silbot-Webhook/wiki/Installer)
     * [Webhook](https://github.com/SilverOS/Silbot-Webhook/wiki/Webhook)
   * [Configuration](https://github.com/SilverOS/Silbot-Webhook/wiki/Config)
   * [Files](https://github.com/SilverOS/Silbot-Webhook/wiki/Files)
