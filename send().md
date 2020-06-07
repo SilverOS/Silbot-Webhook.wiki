@@ -1,4 +1,4 @@
-<a href="https://github.com/SilverOS/Silbot-Webhook/blob/889926a7fe0c573f534d8ebe1bf1d9f4bb989150/functions/objects.php#L469">(Every main media object)->send()</a> downloads a media with [getFile](https://core.telegram.org/bots/api#getfile) is made to resend a media to another place, it usually has these properties:
+<a href="https://github.com/SilverOS/Silbot-Webhook/blob/889926a7fe0c573f534d8ebe1bf1d9f4bb989150/functions/objects.php#L469">(Every main media object)->send()</a> is made to resend a media to another place, it usually has these properties:
 
 ```php
 function send($chat, ... ,$botObject = false) {
