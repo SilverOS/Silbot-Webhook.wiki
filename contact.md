@@ -1,0 +1,1 @@
+botApi object for [Contact](https://core.telegram.org/bots/api#contact) type and parses it in format `$this->key = value` (like [message](https://github.com/SilverOS/Silbot-Webhook/wiki/message) class).
