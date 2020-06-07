@@ -11,7 +11,7 @@
     <ul> 
     <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/update">update</a></li>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/botApi">botApi</a></summary>
-    <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/botApi--sendRequest()">sendRequest()</a></li></ul></details></li>
+    <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/botApi--sendRequest()">sendRequest()</a></li><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/editInline*()">editInline*()</a></li></ul></details></li>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/message">message</a></summary>
     <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/message--forwardMessage">forwardMessage()</a></li>
     <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/message--deleteMessage">deleteMessage()</a></li>
@@ -57,29 +57,38 @@
          <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li></ul>
         </details></li>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/photo">photo</a></summary>
-         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li></ul>
+         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">send()</a></li></ul>
         </details></li>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/sticker">sticker</a></summary>
-         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li></ul>
+         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/send()">send()</a></li></ul>
         </details></li>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/audio">audio</a></summary>
-         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li></ul>
+         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/send()">send()</a></li></ul>
         </details></li>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/voice">voice</a></summary>
-         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li></ul>
+         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/send()">send()</a></li></ul>
         </details></li>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/document">document</a></summary>
-         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li></ul>
+         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/send()">send()</a></li></ul>
         </details></li>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/animation">animation</a></summary>
-         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li></ul>
+         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/send()">send()</a></li></ul>
         </details></li>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/video_note">video_note</a></summary>
-         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li></ul>
+         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/send()">send()</a></li></ul>
         </details></li>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/video">video</a></summary>
-         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li></ul>
+         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/send()">send()</a></li></ul>
         </details></li>
+    <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/poll">poll</a></summary>
+         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/getOptions()">getOptions()</a></li></ul>
+        </details></li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/polloption">pollOpton</a></li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/contact">contact</a></li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/dice">dice</a></li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/location">location</a></li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/venue">venue</a></li>
+
     </ul>
     </details>
     </details>
