@@ -1,0 +1,1 @@
+botApi object for [Sticker](https://core.telegram.org/bots/api#sticker) type and parses it in format `$this->key = value` (like [message](https://github.com/SilverOS/Silbot-Webhook/wiki/message) class).
