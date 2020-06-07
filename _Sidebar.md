@@ -57,7 +57,7 @@
          <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li></ul>
         </details></li>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/photo">photo</a></summary>
-         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">send()</a></li></ul>
+         <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/send()">send()</a></li></ul>
         </details></li>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/sticker">sticker</a></summary>
          <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/download()">download()</a></li><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/send()">send()</a></li></ul>
