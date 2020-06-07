@@ -1,0 +1,1 @@
+botApi object for [File](https://core.telegram.org/bots/api#file) type
