@@ -4,5 +4,5 @@
 function send($chat, ... ,$botObject = false) {
 ```
 * `$chat`: Is always the first variable and the only required
-* ... : are the normal arguments to the send.. Method, excluding information already stored in the file class (like file_id,duration etc.)
+* `...`: are the normal arguments to the send.. Method, excluding information already stored in the file class (like file_id,duration etc.)
 * `$botObject` **OPTIONAL**: is a <a href="https://github.com/SilverOS/Silbot-Webhook/wiki/botApi">botApi</a> object, if not defined uses a global variable `$bot`
