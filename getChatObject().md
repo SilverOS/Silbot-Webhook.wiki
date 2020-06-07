@@ -1,0 +1,1 @@
+getChatObject() returns [Chat](https://github.com/SilverOS/Silbot-Webhook/wiki/chat) object for that chat.
