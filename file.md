@@ -1,1 +1,1 @@
-botApi object for [File](https://core.telegram.org/bots/api#file) type
+botApi object for [File](https://core.telegram.org/bots/api#file) type and parses it in format `$this->key = value` (like [message](https://github.com/SilverOS/Silbot-Webhook/wiki/message) class).
