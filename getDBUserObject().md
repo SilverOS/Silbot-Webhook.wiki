@@ -1,0 +1,1 @@
+getDBUserObject() returns [DBUser](https://github.com/SilverOS/Silbot-Webhook/wiki/DBUser) object for that user.
