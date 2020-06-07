@@ -39,6 +39,9 @@
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/TGDBUser">TGDBUser</a></summary>
     <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/htmlmention">htmlmention</a></li>
     <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/setColumn()">setColumn()</a></li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/getDBUserObject()">getDBUserObject()</a></li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/getUserObject()">getUserObject()</a></li>
+    <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/getChatObject()">getChatObject()</a></li>
     <li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/markdownmention">markdownmention</a></li></ul></details>
     <li><details><summary><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/callback_query">callback_query</a></summary>
     <ul><li><a href="https://github.com/SilverOS/Silbot-Webhook/wiki/answer()">answer()</a></li></ul>    </details>
