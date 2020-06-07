@@ -1,0 +1,1 @@
+getUserObject() returns [User](https://github.com/SilverOS/Silbot-Webhook/wiki/user) object for that user.
